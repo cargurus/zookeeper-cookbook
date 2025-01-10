@@ -2,6 +2,10 @@
 
 This file is used to list changes made in each version of zookeeper.
 
+## 17.0.0
+
+* Upgrade `java` cookbook to v12.x
+
 ## 16.0.0
 
 * Upgrade `java` cookbook to v11.x

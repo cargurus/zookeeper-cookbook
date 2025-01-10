@@ -13,6 +13,6 @@ supports         'ubuntu', '>= 18.04'
 supports         'centos', '>= 7.0'
 supports         'redhat', '>= 7.0'
 
-depends          'java', '~> 11.1'
+depends          'java', '~> 12.1'
 depends          'magic', '>= 1.1'
 depends          'ark', '~> 6.0'
